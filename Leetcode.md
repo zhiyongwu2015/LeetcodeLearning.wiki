@@ -16,6 +16,7 @@ class Solution{
 public:
        int lengthOfLongestSubsring(string ss){
         vector<int> m(256,-1);
+int start=0,res=0;
      }
 }
 ```
