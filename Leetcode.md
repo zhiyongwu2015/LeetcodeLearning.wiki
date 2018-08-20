@@ -1,5 +1,5 @@
 # The topic of BFS of Leetcode 
-##Longest Substring Without Repeating Characters  
+## Longest Substring Without Repeating Characters  
 Given a string, find the length of the longest substring without repeating characters.
 
 Examples:
