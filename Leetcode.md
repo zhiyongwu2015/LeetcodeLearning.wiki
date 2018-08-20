@@ -16,7 +16,53 @@ class Solution{
 public:
        int lengthOfLongestSubsring(string ss){
         vector<int> m(256,-1);
-int start=0,res=0;
+        int start=0,res=0;
+        for(int i=0;i<ss.size();i++)
+        {
+          if(m[ss[i]]==-1||m[ss[i]]<start) 
+                res=max(res,i-start+1);
+           else
+                start=m[ss[i]];
+         m[ss[i]]=i+1; 
+        }
+        return res;
+     }
+}
+```
+### 解法2
+``` C++
+class Solution{
+public:
+       int lengthOfLongestSubsring(string ss){
+        vector<int> m(256,-1);
+        int start=0,res=0;
+        for(int i=0;i<ss.size();i++)
+        {
+          start=max(start,m[ss[i]]);
+          m[ss[i]]=i;
+          res=max(res,i-left);
+        }
+        return res;
+     }
+}
+```
+### 解法3
+&emsp;&emsp;使用set，把出现过的字符都放入set中，遇到set中没有的字符就加入set中并更新结果res，遇到重复的，从左边开始删字符，直到删到重复的字符停止：
+``` C++
+class Solution{
+public:
+       int lengthOfLongestSubsring(string ss){
+        int res = 0, left = 0, i = 0, n = s.size();
+        unordered_set<char> t;
+        while (i < n) {
+            if (!t.count(s[i])) {
+                t.insert(s[i++]);
+                res = max(res, (int)t.size());
+            }  else {
+                t.erase(s[left++]);
+            }
+        }
+        return res;
      }
 }
 ```
