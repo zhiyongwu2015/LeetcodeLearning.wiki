@@ -1,4 +1,4 @@
-# The topic of BFS of Leetcode 
+# The Solution of this topic
 ## 3.Longest Substring Without Repeating Characters  
 &emsp;Given a string, find the length of the longest substring without repeating characters.
 
@@ -65,4 +65,16 @@ public:
         return res;
      }
 }
-```
+```    
+    
+
+## 5. Longest Palindromic Substring
+Example 1:
+
+Input: "babad"
+Output: "bab"
+Note: "aba" is also a valid answer.
+Example 2:
+
+Input: "cbbd"
+Output: "bb"
