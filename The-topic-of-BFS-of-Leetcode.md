@@ -90,12 +90,20 @@ Follow up:
 Coud you solve it without converting the integer to a string?  
 &emsp;&emsp;可以通过取整数和取余来实现比较，进而实现对数字是否是回文的判断。
 ``` c++
- Class Solution{
+ Class Solution1{
 public:
       bool isPalindrome(int x){
               if(x<0) return false;
               int div=1;
-              
+              while(x%div>10) div*=10;
+              while(x>0){
+              int left=x/div;
+              int right=x%div;
+              if(left!=right) return false;
+               x=(x%div)/10;
+               div=div/100;
+            }
+         return true;
       }
 }
 ```
