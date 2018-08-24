@@ -68,15 +68,34 @@ public:
 ```    
     
 
-## 5. Longest Palindromic Substring
+## Palindrome Number 验证回文数字
+Determine whether an integer is a palindrome. An integer is a palindrome when it reads the same backward as forward.
+
 Example 1:
 
-Input: "babad"
-Output: "bab"
-Note: "aba" is also a valid answer.    
-
+Input: 121
+Output: true
 Example 2:
 
-Input: "cbbd"
-Output: "bb"    
-&emsp;&emsp;
+Input: -121
+Output: false
+Explanation: From left to right, it reads -121. From right to left, it becomes 121-. Therefore it is not a palindrome.
+Example 3:
+
+Input: 10
+Output: false
+Explanation: Reads 01 from right to left. Therefore it is not a palindrome.
+Follow up:
+
+Coud you solve it without converting the integer to a string?  
+&emsp;&emsp;可以通过取整数和取余来实现比较，进而实现对数字是否是回文的判断。
+``` c++
+ Class Solution{
+public:
+      bool isPalindrome(int x){
+              if(x<0) return false;
+              int div=1;
+              
+      }
+}
+```
